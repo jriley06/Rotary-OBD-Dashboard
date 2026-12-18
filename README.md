@@ -6,10 +6,11 @@ This repository hosts application updates for the **ESP32-S3 primary controller 
 
 > **Already running the dashboard?** Use Wi-Fi for routine updates, or the Windows USB updater for a wired update, a private full-flash backup, or manual USB restoration.
 >
-> **Brand-new screen running the factory demo?** These are not first-time installation images. A separate factory-to-dashboard installer is not available yet. Do not flash a release application or another device's backup to a factory-demo board.
+> **Brand-new screen running the factory demo?** Use the [Factory Installer R4C Beta](https://github.com/jriley06/Rotary-OBD-Dashboard/releases/tag/factory-installer-r4c-beta). It installs both processors and all 47 splash screens, with verified device-specific backups before erase. Do not flash a routine release application or another device's backup to a factory-demo board.
 
 ## Downloads and compatibility
 
+- [Factory Installer R4C Beta — first-time installation and full-backup recovery](https://github.com/jriley06/Rotary-OBD-Dashboard/releases/tag/factory-installer-r4c-beta)
 - [Latest firmware release](https://github.com/jriley06/Rotary-OBD-Dashboard/releases/latest)
 - [Windows Dashboard Updater R4.2 (ZIP)](https://github.com/jriley06/Rotary-OBD-Dashboard/releases/download/v18.2.1/Dashboard_Updater_R4_2.zip)
 - [Espressif esptool v5.3.1 (official Windows download)](https://github.com/espressif/esptool/releases/tag/v5.3.1)
@@ -26,6 +27,16 @@ This repository hosts application updates for the **ESP32-S3 primary controller 
 The Windows updater validates the board, exact partition map, flash size, boot metadata, release image and backup before writing. It is not a generic ESP32 flasher. Factory firmware, other screen models and secondary ESP32 updates are outside this workflow.
 
 **Before doing any update:** park the vehicle, use a reliable USB power source and cable, and keep a private, verified full backup for the specific device. Never update while driving. Do not disconnect power during installation, verification or reboot. The rotary display is supplemental instrumentation; it is not a replacement for the vehicle's required instruments.
+
+---
+
+## First-time installation (factory demo)
+
+Use the [factory installer release](https://github.com/jriley06/Rotary-OBD-Dashboard/releases/tag/factory-installer-r4c-beta) and follow its installation and backup/recovery instructions. Download the installer ZIP, extract it, read `START_HERE.txt`, and run `Test-Factory-Installer.cmd` before opening `Start-Factory-Installer.cmd`. No Arduino IDE is required, but the installer uses the official Espressif Windows tools (esptool and espefuse 5.3.1).
+
+This is a **beta** for the original, recognized Waveshare 1.8-inch dual-processor factory demo. The installer checks and backs up both processors before asking permission to erase. Flip the USB-C plug only when prompted. Keep both verified backups private and in a second safe location. Unknown factory variants are blocked. For full recovery, follow the bundled `README_RECOVERY.txt` and check the matching receipt before writing. Other factory firmware variants, public receipt-based factory restore writes, and recovery from power loss are not separately certified.
+
+Already installed? The normal Wi-Fi and USB update procedures below remain unchanged. The factory installer is intentionally a separate prerelease.
 
 ---
 
