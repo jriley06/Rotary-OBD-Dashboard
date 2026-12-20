@@ -12,7 +12,7 @@ This repository hosts application updates for the **ESP32-S3 primary controller 
 
 - [Factory Installer R4C Beta — first-time installation and full-backup recovery](https://github.com/jriley06/Rotary-OBD-Dashboard/releases/tag/factory-installer-r4c-beta)
 - [Latest firmware release](https://github.com/jriley06/Rotary-OBD-Dashboard/releases/latest)
-- [Windows Dashboard Updater R4.2 (ZIP)](https://github.com/jriley06/Rotary-OBD-Dashboard/releases/download/v18.2.1/Dashboard_Updater_R4_2.zip)
+- [Windows Dashboard Updater R4.2 (ZIP)](https://github.com/jriley06/Rotary-OBD-Dashboard/releases/download/v180201/Dashboard_Updater_R4_2.zip)
 - [Espressif esptool v5.3.1 (official Windows download)](https://github.com/espressif/esptool/releases/tag/v5.3.1)
 
 | Item | Supported configuration |
@@ -22,7 +22,7 @@ This repository hosts application updates for the **ESP32-S3 primary controller 
 | Firmware | Stage 18 R2 or later, release identity for this target and IPC 4 |
 | Windows utility | R4.2; Windows PowerShell 5.1, .NET Framework/Windows Forms, esptool 5.x (5.3.1 tested) |
 | Wi-Fi | 2.4 GHz network with internet access |
-| Current tested firmware release | v18.2.1 / embedded version 180201 |
+| Current tested firmware release | v180201 / embedded version 180201 |
 
 The Windows updater validates the board, exact partition map, flash size, boot metadata, release image and backup before writing. It is not a generic ESP32 flasher. Factory firmware, other screen models and secondary ESP32 updates are outside this workflow.
 
@@ -119,7 +119,7 @@ The restore receipt is specific to the last wireless update and both correspondi
 
 ### Install the utility once
 
-1. On a Windows PC, download [Dashboard_Updater_R4_2.zip](https://github.com/jriley06/Rotary-OBD-Dashboard/releases/download/v18.2.1/Dashboard_Updater_R4_2.zip) and choose **Extract All**. Do not run it from inside the compressed archive.
+1. On a Windows PC, download [Dashboard_Updater_R4_2.zip](https://github.com/jriley06/Rotary-OBD-Dashboard/releases/download/v180201/Dashboard_Updater_R4_2.zip) and choose **Extract All**. Do not run it from inside the compressed archive.
 2. If you do not already have esptool v5.3.1, visit the [official Espressif v5.3.1 release](https://github.com/espressif/esptool/releases/tag/v5.3.1), expand Assets and download the Windows archive matching your PC (AMD64 for an ordinary 64-bit Intel/AMD Windows PC). Extract it. Copy the official `esptool.exe` into the updater folder, or use the updater's esptool Browse button to select its location. No Arduino IDE or separate Python install is needed when using the official standalone executable.
 
    If you already have Arduino IDE with Espressif board tools installed, you can browse to the existing version 5.3.1 executable instead (often under `%LOCALAPPDATA%\Arduino15\packages\esp32\tools\esptool_py\5.3.1\esptool.exe`).
